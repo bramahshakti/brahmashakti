@@ -400,4 +400,150 @@ document.getElementById("year").textContent=new Date().getFullYear();const topBu
  });
 })();
 </script>
+ <!-- BRAHMASHAKTI — SEASON UPDATE -->
+<style>
+  .bs-popup {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    z-index: 9999;
+    width: min(370px, calc(100vw - 32px));
+    background: linear-gradient(155deg, #09193f 0%, #122c6b 62%, #1b3d8f 100%);
+    color: #ffffff;
+    border: 1px solid rgba(196, 220, 255, 0.36);
+    border-radius: 16px;
+    padding: 18px 18px 16px;
+    box-shadow: 0 20px 46px rgba(5, 13, 34, 0.36), inset 0 1px 0 rgba(255, 255, 255, 0.16);
+    transform: translateY(24px) scale(0.97);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+    font-family: inherit;
+    overflow: hidden;
+  }
+  .bs-popup.is-open {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+    pointer-events: auto;
+  }
+  .bs-popup::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 3px;
+    background: linear-gradient(90deg, rgba(147, 197, 253, 0.3), #ffffff, rgba(147, 197, 253, 0.3));
+    background-size: 200% 100%;
+    animation: bsBarSlide 4.5s linear infinite;
+  }
+  @keyframes bsBarSlide {
+    0% { background-position: 0% 50%; }
+    100% { background-position: 200% 50%; }
+  }
+  .bs-popup-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+  }
+  .bs-popup-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: #dbeafe;
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(219, 234, 254, 0.22);
+    padding: 3px 9px;
+    border-radius: 999px;
+  }
+  .bs-popup-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #ffffff;
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.85);
+  }
+  .bs-popup-close {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+    width: 28px;
+    height: 28px;
+    border-radius: 8px;
+    font-size: 17px;
+    line-height: 1;
+    cursor: pointer;
+  }
+  .bs-popup-title {
+    margin: 0 0 6px;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: 0.01em;
+    color: #ffffff;
+  }
+  .bs-popup-text {
+    margin: 0 0 14px;
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: #e6f0ff;
+  }
+  .bs-popup-foot {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .bs-popup-action {
+    display: inline-block;
+    background: #ffffff;
+    color: #09193f;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 9px 14px;
+    border-radius: 9px;
+    box-shadow: 0 6px 16px rgba(5, 13, 34, 0.24);
+  }
+  .bs-popup-hide {
+    background: transparent;
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    color: #e6f0ff;
+    font-size: 12.5px;
+    padding: 8px 12px;
+    border-radius: 9px;
+    cursor: pointer;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .bs-popup, .bs-popup::before, .bs-popup-dot { transition: none; animation: none; }
+  }
+</style>
+
+<aside class="bs-popup" id="bsSeasonPopup" role="dialog" aria-label="Seasonal announcement">
+  <div class="bs-popup-head">
+    <span class="bs-popup-badge"><span class="bs-popup-dot"></span>Makar Sankranti</span>
+    <button class="bs-popup-close" id="bsSeasonClose" type="button" aria-label="Close">&times;</button>
+  </div>
+  <h4 class="bs-popup-title">Season of Renewal &amp; Inquiry</h4>
+  <p class="bs-popup-text">
+    Warm Makar Sankranti greetings from Brahmashakti. Voluntary single-passage research batches are open.
+  </p>
+  <div class="bs-popup-foot">
+    <a class="bs-popup-action" href="#join">Join Collective</a>
+    <button class="bs-popup-hide" id="bsSeasonHide" type="button">Dismiss</button>
+  </div>
+</aside>
+
+<script>
+  (function () {
+    const popup = document.getElementById("bsSeasonPopup");
+    if (!popup) return;
+    setTimeout(() => popup.classList.add("is-open"), 1100);
+    const closePopup = () => popup.classList.remove("is-open");
+    document.getElementById("bsSeasonClose")?.addEventListener("click", closePopup);
+    document.getElementById("bsSeasonHide")?.addEventListener("click", closePopup);
+  })();
+</script>
 </body></html>
