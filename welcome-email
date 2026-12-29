@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="x-apple-disable-message-reformatting">
+<title>Welcome to Brahma Shakti</title>
+</head>
+
+<body style="margin:0;padding:0;background-color:#EAF1FC;font-family:'Arial Narrow',Arial,Helvetica,sans-serif;color:#102B50;">
+
+<div style="display:none;font-size:1px;color:#EAF1FC;line-height:1px;max-height:0;overflow:hidden;">
+Your official Brahma Shakti membership has been confirmed.
+</div>
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#EAF1FC">
+<tr>
+<td align="center" style="padding:35px 12px;">
+
+<table role="presentation" width="640" cellpadding="0" cellspacing="0" border="0" bgcolor="#FFFFFF" style="width:100%;max-width:640px;">
+
+<!-- TOP FRAME -->
+<tr>
+<td height="8" bgcolor="#102E59" style="height:8px;font-size:0;">&nbsp;</td>
+</tr>
+
+<!-- BANNER -->
+<tr>
+<td style="padding:0;">
+<img
+src="https://user15578.na.imgto.link/public/20261229/346e5090f49fa47cf6ec8ed8-14a5b939-f171-4b46-bcca-569208edb5a5.avif"
+width="640"
+alt="Brahma Shakti"
+style="display:block;width:100%;max-width:640px;height:auto;border:0;"
+>
+</td>
+</tr>
+
+<!-- MEMBERSHIP STRIP -->
+<tr>
+<td bgcolor="#102E59" style="padding:17px 38px;">
+<p style="margin:0;font-size:10px;letter-spacing:3px;font-weight:bold;color:#FFFFFF;">
+MEMBERSHIP VERIFICATION
+</p>
+</td>
+</tr>
+
+<!-- HERO -->
+<tr>
+<td style="padding:52px 46px 25px;">
+
+<p style="margin:0 0 20px;font-size:12px;line-height:19px;font-weight:800;letter-spacing:3px;color:#4773A8;">
+OFFICIAL MEMBERSHIP CONFIRMATION
+</p>
+
+<h1 style="margin:0;font-family:'Arial Narrow',Arial,Helvetica,sans-serif;font-size:42px;line-height:49px;font-weight:900;letter-spacing:-1px;color:#102B50;">
+Welcome to<br>
+Brahma Shakti
+</h1>
+
+<table role="presentation" cellpadding="0" cellspacing="0" style="margin-top:25px;">
+<tr>
+<td width="75" height="5" bgcolor="#245DA1" style="font-size:0;">&nbsp;</td>
+<td width="12" style="font-size:0;">&nbsp;</td>
+<td width="25" height="5" bgcolor="#BDD2EF" style="font-size:0;">&nbsp;</td>
+</tr>
+</table>
+
+</td>
+</tr>
+
+<!-- GREETING -->
+<tr>
+<td style="padding:12px 46px 35px;">
+
+<p style="margin:0 0 22px;font-family:'Arial Narrow',Arial,sans-serif;font-size:23px;line-height:32px;font-weight:800;color:#102B50;">
+Dear [MEMBER_NAME],
+</p>
+
+<p style="margin:0;font-family:'Arial Narrow',Arial,sans-serif;font-size:19px;line-height:34px;font-weight:700;color:#193B69;">
+Thank you for applying to join Brahma Shakti. We have reviewed your submitted information and are pleased to confirm that you are now an official member of our collective.
+</p>
+
+</td>
+</tr>
+
+<!-- MAIN MEMBER ID BOX -->
+<tr>
+<td style="padding:0 30px 38px;">
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" bgcolor="#EDF4FD"
+style="width:100%;background-color:#EDF4FD;border:1px solid #D4E2F5;border-radius:14px;">
+
+<tr>
+<td align="center" style="padding:35px 18px 30px;">
+
+<!-- ID LABEL -->
+<p style="margin:0 0 19px;font-family:'Arial Narrow',Arial,sans-serif;font-size:12px;line-height:19px;font-weight:800;letter-spacing:3px;color:#426B9E;">
+OFFICIAL MEMBER ID
+</p>
+
+<!-- MAIN ID -->
+<p style="margin:0;text-align:center;font-family:'Courier New',Courier,monospace;font-size:34px;line-height:45px;font-weight:900;letter-spacing:2px;color:#174FA0;word-break:break-word;">
+[BS-MM-00001]
+</p>
+
+<!-- ID MESSAGE -->
+<p style="margin:22px 0 0;font-family:'Arial Narrow',Arial,sans-serif;font-size:14px;line-height:23px;font-weight:600;color:#31547F;">
+This is your official membership ID. Please keep it safe and use it for all future communication and assignments.
+</p>
+
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+
+<!-- UPDATES -->
+<tr>
+<td style="padding:0 46px 38px;">
+
+<p style="margin:0 0 32px;font-family:'Arial Narrow',Arial,sans-serif;font-size:19px;line-height:34px;font-weight:700;color:#193B69;">
+We will reach out to you via this email with your upcoming assignments and updates.
+</p>
+
+<!-- SIGNATURE -->
+<table role="presentation" cellpadding="0" cellspacing="0">
+<tr>
+<td width="5" bgcolor="#245DA1" style="width:5px;font-size:0;">&nbsp;</td>
+<td style="padding:5px 0 5px 20px;">
+
+<p style="margin:0 0 10px;font-family:'Arial Narrow',Arial,sans-serif;font-size:16px;line-height:24px;font-weight:700;color:#31547D;">
+Warm regards,
+</p>
+
+<p style="margin:0;font-family:'Arial Narrow',Arial,sans-serif;font-size:23px;line-height:32px;font-weight:900;color:#102B50;">
+Brahma Shakti Team
+</p>
+
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+
+<!-- FOOTER -->
+<tr>
+<td bgcolor="#091F40" style="padding:30px 25px;">
+
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0">
+<tr>
+<td align="center">
+
+<p style="margin:0 0 15px;font-family:'Courier New',Courier,monospace;font-size:10px;letter-spacing:3px;color:#AFC9EB;">
+BRAHMASHAKTI
+</p>
+
+<table role="presentation" width="55" cellpadding="0" cellspacing="0">
+<tr>
+<td height="2" bgcolor="#FFFFFF" style="height:2px;font-size:0;">&nbsp;</td>
+</tr>
+</table>
+
+<p style="margin:17px 0 0;font-size:12px;line-height:22px;color:#FFFFFF;">
+© 2027 Brahma Shakti. All rights reserved.
+</p>
+
+</td>
+</tr>
+</table>
+
+</td>
+</tr>
+
+<!-- BOTTOM FRAME -->
+<tr>
+<td height="6" bgcolor="#3269AC" style="height:6px;font-size:0;">&nbsp;</td>
+</tr>
+
+</table>
+
+</td>
+</tr>
+</table>
+
+</body>
+</html>
